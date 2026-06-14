@@ -34,10 +34,10 @@ export const FEATURES_DATA = [
 ]
 
 export const FOOTER_LINKS = [
-  { label: 'Home', href: '#hero' },
-  { label: 'Features', href: '#features' },
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'Resources', href: '#resources' },
-  { label: 'Support', href: '#support' },
-  { label: 'About', href: '#about' },
+  { label: 'Home', href: '/' },
+  { label: 'Features', href: '/features' },
+  { label: 'Solutions', href: '/solutions' },
+  { label: 'Resources', href: '/resources' },
+  { label: 'Support', href: '/support' },
+  { label: 'About', href: '/about' },
 ]
