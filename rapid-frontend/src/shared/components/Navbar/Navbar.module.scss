@@ -1,0 +1,193 @@
+@use '../../styles/variables' as *;
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba($bg-main, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: all $transition-base;
+
+  &.scrolled {
+    border-bottom-color: $border-color;
+    box-shadow: $shadow-sm;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (min-width: $bp-desktop) {
+    padding: 0 64px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: transform $transition-fast;
+  background: none;
+  border: none;
+
+  &:hover {
+    transform: scale(1.03);
+  }
+}
+
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: 4px;
+
+  @media (min-width: $bp-tablet) {
+    display: flex;
+  }
+}
+
+.navItem {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: $radius-full;
+  background: transparent;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: all $transition-fast;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: $radius-full;
+    border: 1.5px solid $dark-green;
+    opacity: 0;
+    transform: scaleX(0.5);
+    transition: all $transition-fast;
+  }
+
+  &:hover::before {
+    opacity: 0.3;
+    transform: scaleX(1);
+  }
+
+  &.active {
+    background: $dark-green;
+    border-color: $dark-green;
+
+    .navLabel {
+      color: $white;
+    }
+
+    &::before {
+      display: none;
+    }
+  }
+}
+
+.navLabel {
+  position: relative;
+  font-size: 15px;
+  font-weight: 500;
+  color: $text-dark;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.desktopActions {
+  display: none;
+
+  @media (min-width: $bp-tablet) {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1001;
+
+  @media (min-width: $bp-tablet) {
+    display: none;
+  }
+
+  span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: $text-dark;
+    border-radius: 2px;
+    transition: all $transition-fast;
+  }
+
+  &.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  &.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  &.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+.mobileMenu {
+  overflow: hidden;
+  background: $bg-card;
+  border-bottom: 1px solid $border-color;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobileLink {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  color: $text-dark;
+  border-radius: $radius-md;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: all $transition-fast;
+
+  &.active {
+    background: $dark-green;
+    color: $white;
+  }
+
+  &:hover:not(.active) {
+    background: rgba($dark-green, 0.04);
+  }
+}
+
+.mobileActions {
+  padding-top: 12px;
+  display: flex;
+}
