@@ -11,7 +11,7 @@ import styles from './Loader.module.scss'
 
 function Loader({ size = 40 }) {
   return (
-    <div className={styles.loader} role="status" aria-live="polite">
+    <div className={styles.loader} role="status" aria-live="polite" aria-label="Loading">
       <div
         className={styles.spinner}
         style={{
