@@ -1,0 +1,81 @@
+@use '../../../shared/styles/variables' as *;
+
+.section {
+  padding: 40px 24px 60px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 56px 40px 80px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 72px 64px 100px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: $radius-xl;
+  padding: 32px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 40px 36px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 48px 44px;
+  }
+}
+
+.innerGreen {
+  background: rgba($dark-green, 0.03);
+  border: 1px solid rgba($dark-green, 0.1);
+}
+
+.header {
+  max-width: 800px;
+  margin-bottom: 32px;
+
+  @media (min-width: $bp-tablet) {
+    margin-bottom: 40px;
+  }
+}
+
+.heading {
+  font-family: $font-secondary;
+  font-size: 28px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 16px;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.8;
+  color: $text-secondary;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}
+
+.cta {
+  margin-top: 24px;
+}
+
+.grid {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.includedWrap {
+  width: 100%;
+  max-width: 560px;
+}

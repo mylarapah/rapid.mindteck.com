@@ -1,0 +1,102 @@
+@use '../../../shared/styles/variables' as *;
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 60px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 120px 40px 80px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 140px 64px 100px;
+  }
+}
+
+.inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.container {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-xl;
+  padding: 48px 32px;
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: $shadow-lg;
+
+  @media (min-width: $bp-tablet) {
+    padding: 64px 56px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 80px 72px;
+  }
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 42px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  max-width: 720px;
+  margin: 0 auto;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 56px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    font-size: 72px;
+  }
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $text-secondary;
+  max-width: 640px;
+  margin: 20px auto 0;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+    margin-top: 24px;
+  }
+}
+
+.para {
+  font-size: 14px;
+  line-height: 1.8;
+  color: $text-secondary;
+  max-width: 640px;
+  margin: 16px auto 0;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 15px;
+    margin-top: 18px;
+  }
+}
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 28px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    margin-top: 36px;
+  }
+}

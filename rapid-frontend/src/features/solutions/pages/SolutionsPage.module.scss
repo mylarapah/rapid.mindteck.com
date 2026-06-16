@@ -1,0 +1,33 @@
+@use '../../../shared/styles/variables' as *;
+
+.section {
+  padding: 40px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 56px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 72px 64px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: $radius-xl;
+  padding: 32px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 40px 36px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 48px 44px;
+  }
+}
+
+.innerGreen {
+  background: rgba($dark-green, 0.03);
+  border: 1px solid rgba($dark-green, 0.1);
+}
