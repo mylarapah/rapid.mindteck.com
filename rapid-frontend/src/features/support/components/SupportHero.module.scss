@@ -1,0 +1,183 @@
+@use '../../../shared/styles/variables' as *;
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 140px 24px 80px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 160px 40px 100px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 180px 64px 120px;
+  }
+}
+
+.inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+  align-items: center;
+
+  @media (min-width: $bp-laptop) {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (min-width: $bp-tablet) {
+    gap: 20px;
+  }
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 42px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  max-width: 600px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 56px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    font-size: 72px;
+  }
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $text-secondary;
+  max-width: 540px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}
+
+.para {
+  font-size: 14px;
+  line-height: 1.6;
+  color: $text-secondary;
+  max-width: 480px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 15px;
+  }
+}
+
+.illustration {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @media (min-width: $bp-tablet) {
+    height: 380px;
+  }
+
+  @media (min-width: $bp-laptop) {
+    height: 420px;
+  }
+}
+
+.glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, rgba($hover-green, 0.08), transparent 70%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.orbit {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.iconCard {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md;
+  will-change: transform;
+  pointer-events: none;
+  z-index: 2;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.headset {
+  top: 10%;
+  left: 15%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 8%;
+    left: 20%;
+  }
+}
+
+.chat {
+  top: 55%;
+  right: 5%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 50%;
+    right: 10%;
+  }
+}
+
+.shield {
+  top: 55%;
+  left: 10%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 52%;
+    left: 14%;
+  }
+}
+
+.mail {
+  top: 20%;
+  right: 15%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 18%;
+    right: 20%;
+  }
+}
