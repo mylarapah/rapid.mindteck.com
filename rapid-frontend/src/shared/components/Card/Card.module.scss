@@ -1,0 +1,10 @@
+@use '../../styles/variables' as *;
+
+.card {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-xl;
+  padding: 40px;
+  transition: box-shadow $transition-base;
+  box-shadow: $shadow-sm;
+}

@@ -1,0 +1,61 @@
+@use '../../../shared/styles/variables' as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.heading {
+  font-family: $font-secondary;
+  font-size: 28px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 32px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+
+  @media (min-width: $bp-tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(117, 107, 255, 0.04);
+  border: 1px solid rgba(117, 107, 255, 0.1);
+  border-radius: $radius-lg;
+  padding: 18px 20px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 20px 24px;
+  }
+}
+
+.bullet {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: $text-dark;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}

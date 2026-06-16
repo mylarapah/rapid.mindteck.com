@@ -1,0 +1,53 @@
+@use 'variables' as *;
+@use 'reset';
+
+:root {
+  --bg-main: #{$bg-main};
+  --bg-card: #{$bg-card};
+  --dark-green: #{$dark-green};
+  --hover-green: #{$hover-green};
+  --text-dark: #{$text-dark};
+  --text-secondary: #{$text-secondary};
+  --purple-orb: #{$purple-orb};
+  --blue-orb: #{$blue-orb};
+  --yellow-highlight: #{$yellow-highlight};
+  --border-color: #{$border-color};
+  --white: #{$white};
+  --font-primary: #{$font-primary};
+  --font-secondary: #{$font-secondary};
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 0 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 0 64px;
+  }
+}
+
+.section-padding {
+  padding: 80px 0;
+
+  @media (min-width: $bp-tablet) {
+    padding: 120px 0;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

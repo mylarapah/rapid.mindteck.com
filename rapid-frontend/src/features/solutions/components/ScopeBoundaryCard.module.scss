@@ -1,0 +1,75 @@
+@use '../../../shared/styles/variables' as *;
+
+.card {
+  border-radius: $radius-xl;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  border: 1px solid;
+  transition: box-shadow $transition-base;
+
+  @media (min-width: $bp-tablet) {
+    padding: 36px;
+  }
+}
+
+.included {
+  background: rgba($dark-green, 0.03);
+  border-color: rgba($dark-green, 0.1);
+  box-shadow: $shadow-sm;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.excluded {
+  background: rgba(#D8A84C, 0.04);
+  border-color: rgba(#D8A84C, 0.12);
+  box-shadow: $shadow-sm;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 22px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: $text-dark;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}

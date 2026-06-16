@@ -1,0 +1,52 @@
+@use '../../styles/variables' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: $text-dark;
+}
+
+.input,
+.textarea {
+  padding: 12px 16px;
+  border: 1.5px solid $border-color;
+  border-radius: $radius-md;
+  font-size: 15px;
+  color: $text-dark;
+  background: $white;
+  outline: none;
+  transition: border-color $transition-fast;
+
+  &:focus {
+    border-color: $dark-green;
+    box-shadow: 0 0 0 3px rgba($dark-green, 0.08);
+  }
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.success {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.successText {
+  font-size: 16px;
+  color: $hover-green;
+  font-weight: 500;
+}

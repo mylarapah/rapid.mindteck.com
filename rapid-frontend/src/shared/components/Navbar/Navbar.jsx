@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useMemo, memo } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { NAV_LINKS } from '../../constants'
+import { ROUTES } from '../../../config/routes'
 import Button from '../Button'
 import styles from './Navbar.module.scss'
 
@@ -12,6 +13,7 @@ const Navbar = memo(function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
 
   const active = useMemo(() => {
+    if (location.pathname === ROUTES.SIGN_IN) return null
     const matched = NAV_LINKS.find((l) => l.href === location.pathname)
     return matched ? matched.label : 'Home'
   }, [location.pathname])
@@ -39,6 +41,14 @@ const Navbar = memo(function Navbar() {
       window.scrollTo({ top: 0, behavior: 'smooth' })
     }
   }, [location.pathname, navigate])
+
+  const handleSignInClick = useCallback(() => {
+    navigate(ROUTES.SIGN_IN)
+  }, [navigate])
+
+  const handleSignUpClick = useCallback(() => {
+    navigate(ROUTES.SIGN_UP)
+  }, [navigate])
 
   return (
     <nav
@@ -72,7 +82,10 @@ const Navbar = memo(function Navbar() {
         </div>
 
         <div className={styles.desktopActions}>
-          <Button variant="primary" size="md" ariaLabel="Sign in to RAPID">
+          <Button variant="secondary" size="md" ariaLabel="Sign up for RAPID" onClick={handleSignUpClick}>
+            Sign Up
+          </Button>
+          <Button variant="primary" size="md" ariaLabel="Sign in to RAPID" onClick={handleSignInClick}>
             Sign In
           </Button>
         </div>
@@ -106,7 +119,10 @@ const Navbar = memo(function Navbar() {
               </button>
             ))}
             <div className={styles.mobileActions}>
-              <Button variant="primary" size="md" ariaLabel="Sign in">
+              <Button variant="secondary" size="md" ariaLabel="Sign up" onClick={handleSignUpClick}>
+                Sign Up
+              </Button>
+              <Button variant="primary" size="md" ariaLabel="Sign in" onClick={handleSignInClick}>
                 Sign In
               </Button>
             </div>

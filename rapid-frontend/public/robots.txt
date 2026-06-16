@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rapid.mindteck.com/sitemap.xml

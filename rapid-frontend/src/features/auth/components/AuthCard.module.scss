@@ -1,0 +1,30 @@
+@use '../../../shared/styles/variables' as *;
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: 36px;
+  padding: 48px 40px 40px;
+  box-shadow:
+    0 2px 8px rgba(1, 59, 45, 0.04),
+    0 8px 32px rgba(1, 59, 45, 0.06),
+    0 20px 60px rgba(1, 59, 45, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @media (max-width: $bp-tablet) {
+    max-width: 420px;
+    padding: 40px 32px 36px;
+    border-radius: 32px;
+  }
+
+  @media (max-width: $bp-mobile) {
+    max-width: 100%;
+    width: 92%;
+    padding: 36px 24px 32px;
+    border-radius: 28px;
+  }
+}

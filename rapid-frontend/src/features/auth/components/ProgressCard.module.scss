@@ -1,0 +1,176 @@
+@use '../../../shared/styles/variables' as *;
+
+.card {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: 32px;
+  padding: 36px 32px;
+  max-width: 440px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: $shadow-xl;
+
+  @media (max-width: $bp-tablet) {
+    padding: 28px 24px;
+  }
+}
+
+.iconWrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba($dark-green, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 22px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: $text-secondary;
+  margin-bottom: 20px;
+  max-width: 360px;
+}
+
+.qrMock {
+  margin-bottom: 20px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: $border-color;
+  margin-bottom: 20px;
+}
+
+.steps {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 24px;
+}
+
+.stepRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.stepDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+
+  &.done {
+    background: $hover-green;
+  }
+
+  &.active {
+    background: none;
+    border: 2px solid $dark-green;
+  }
+
+  &.pending {
+    background: rgba($dark-green, 0.08);
+  }
+}
+
+.pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: $dark-green;
+}
+
+.stepLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: $text-dark;
+  padding: 10px 0;
+
+  &.done {
+    color: rgba($text-dark, 0.55);
+  }
+
+  &.active {
+    color: $dark-green;
+    font-weight: 600;
+  }
+
+  &.pending {
+    color: rgba($text-dark, 0.4);
+  }
+}
+
+.connector {
+  position: absolute;
+  left: 11px;
+  top: 24px;
+  width: 2px;
+  height: 24px;
+  background: $border-color;
+  z-index: 0;
+
+  &.connectorDone {
+    background: $hover-green;
+  }
+}
+
+.inputRow {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.codeInput {
+  flex: 1;
+}
+
+.codeField {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: $font-primary;
+  color: $text-dark;
+  border: 1.5px solid $border-color;
+  border-radius: $radius-md;
+  background: $white;
+  outline: none;
+  text-align: center;
+  letter-spacing: 0.2em;
+  transition: all $transition-fast;
+
+  &:focus {
+    border-color: $hover-green;
+    box-shadow: 0 0 0 3px rgba($hover-green, 0.1);
+  }
+
+  &::placeholder {
+    color: rgba($text-secondary, 0.3);
+    letter-spacing: 0.15em;
+  }
+}

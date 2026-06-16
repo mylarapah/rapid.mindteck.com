@@ -1,0 +1,58 @@
+@use '../../styles/variables' as *;
+
+.cardOuter {
+  width: 100%;
+}
+
+.card {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.cardInner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: 40px;
+
+  @media (min-width: $bp-tablet) {
+    grid-template-columns: 280px 1fr;
+    gap: 48px;
+    padding: 48px 56px;
+  }
+}
+
+.titleBlock {
+  display: flex;
+  align-items: flex-start;
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 28px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 32px;
+  }
+}
+
+.contentBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $text-secondary;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}

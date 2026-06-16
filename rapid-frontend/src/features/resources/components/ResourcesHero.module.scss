@@ -1,0 +1,192 @@
+@use '../../../shared/styles/variables' as *;
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 100px 24px 60px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 120px 40px 80px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 140px 64px 100px;
+  }
+}
+
+.inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+  align-items: center;
+
+  @media (min-width: $bp-laptop) {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media (min-width: $bp-tablet) {
+    gap: 20px;
+  }
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 42px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  max-width: 600px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 56px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    font-size: 72px;
+  }
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $text-secondary;
+  max-width: 540px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}
+
+.subtext {
+  font-size: 14px;
+  line-height: 1.6;
+  color: $text-secondary;
+  max-width: 480px;
+  opacity: 0;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 15px;
+  }
+}
+
+.illustration {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @media (min-width: $bp-tablet) {
+    height: 380px;
+  }
+
+  @media (min-width: $bp-laptop) {
+    height: 420px;
+  }
+}
+
+.glow {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, rgba($hover-green, 0.08), transparent 70%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.floatingCard {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-md;
+  will-change: transform;
+  pointer-events: none;
+
+  svg {
+    flex-shrink: 0;
+  }
+}
+
+.cardLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: $text-dark;
+  white-space: nowrap;
+}
+
+.cardDoc {
+  top: 15%;
+  left: 5%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 10%;
+    left: 10%;
+  }
+}
+
+.cardLock {
+  top: 55%;
+  right: 8%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 50%;
+    right: 12%;
+  }
+}
+
+.cardDownload {
+  top: 60%;
+  left: 15%;
+  z-index: 3;
+
+  @media (min-width: $bp-tablet) {
+    top: 55%;
+    left: 18%;
+  }
+}
+
+.connector {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.particle {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba($hover-green, 0.15);
+  filter: blur(1px);
+}

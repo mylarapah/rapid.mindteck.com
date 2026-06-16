@@ -1,0 +1,39 @@
+@use '../../styles/variables' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: transparent;
+  border: 1.5px solid $border-color;
+  border-radius: $radius-full;
+  color: $text-dark;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all $transition-base;
+
+  &:hover {
+    background: rgba($dark-green, 0.03);
+    border-color: $dark-green;
+    box-shadow: $shadow-md;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 3px rgba($hover-green, 0.3);
+  }
+}
+
+.label {
+  transition: color $transition-fast;
+}
+
+.btn:hover .label {
+  color: $dark-green;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+}

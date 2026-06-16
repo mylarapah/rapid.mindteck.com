@@ -1,0 +1,78 @@
+@use '../../styles/variables' as *;
+
+.btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: $font-primary;
+  font-weight: 500;
+  border-radius: $radius-full;
+  cursor: pointer;
+  transition: all $transition-base;
+  outline: none;
+  border: none;
+  overflow: hidden;
+
+  &:focus-visible {
+    box-shadow: 0 0 0 3px rgba($hover-green, 0.4);
+  }
+}
+
+.primary {
+  background-color: $dark-green;
+  color: $white;
+  box-shadow: $shadow-sm;
+
+  &:hover {
+    background-color: $dark-green;
+    box-shadow:
+      0 0 8px rgba(16, 185, 129, 0.3),
+      0 0 20px rgba(16, 185, 129, 0.2),
+      0 0 40px rgba(16, 185, 129, 0.12);
+  }
+}
+
+.secondary {
+  background-color: transparent;
+  color: $dark-green;
+  border: 1.5px solid $border-color;
+
+  &:hover {
+    background-color: rgba($dark-green, 0.03);
+    border-color: $dark-green;
+  }
+}
+
+.sm {
+  padding: 8px 20px;
+  font-size: 14px;
+}
+
+.md {
+  padding: 12px 28px;
+  font-size: 15px;
+}
+
+.lg {
+  padding: 16px 36px;
+  font-size: 16px;
+}
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(0);
+  animation: rippleAnim 600ms ease-out;
+  pointer-events: none;
+}
+
+@keyframes rippleAnim {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}

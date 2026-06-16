@@ -1,0 +1,47 @@
+@use '../../../shared/styles/variables' as *;
+
+.nav {
+  width: 100%;
+  padding: 16px 24px;
+  background: $bg-card;
+  border-bottom: 1px solid $border-color;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  @media (min-width: $bp-tablet) {
+    padding: 16px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 16px 64px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: opacity $transition-fast;
+
+  &:hover {
+    opacity: 0.75;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

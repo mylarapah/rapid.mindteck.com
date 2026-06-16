@@ -1,0 +1,328 @@
+@use '../../styles/variables' as *;
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 96px 24px 80px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 120px 40px 100px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 130px 64px 100px;
+  }
+}
+
+.inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+  align-items: center;
+
+  @media (min-width: $bp-laptop) {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  @media (min-width: $bp-tablet) {
+    gap: 24px;
+  }
+}
+
+// Intro highlight text
+.intro {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: $text-secondary;
+  margin-bottom: 4px;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 13px;
+  }
+}
+
+// Heading
+.heading {
+  font-family: $font-secondary;
+  font-size: 72px;
+  font-weight: 500;
+  color: $dark-green;
+  letter-spacing: -0.03em;
+  line-height: 1;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 100px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    font-size: 120px;
+  }
+}
+
+// Subtitle
+.subtitle {
+  font-family: $font-secondary;
+  font-size: 18px;
+  font-weight: 500;
+  color: $text-dark;
+  line-height: 1.3;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 22px;
+  }
+}
+
+// Description
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $text-secondary;
+  max-width: 560px;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}
+
+// CTA Buttons
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+// Illustration area
+.illustration {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+
+  @media (min-width: $bp-tablet) {
+    height: 500px;
+  }
+
+  @media (min-width: $bp-laptop) {
+    height: 560px;
+  }
+}
+
+// Floating cards layer
+.floatingLayer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.floatWrapper {
+  position: absolute;
+  will-change: transform;
+}
+
+// Floating Card base
+.floatingCard {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(117, 107, 255, 0.1);
+  border-radius: $radius-md;
+  box-shadow:
+    0 4px 16px rgba(75, 29, 143, 0.04),
+    0 1px 4px rgba(75, 29, 143, 0.02);
+  transition: box-shadow $transition-fast;
+  pointer-events: auto;
+
+  &:hover {
+    box-shadow:
+      0 8px 32px rgba(117, 107, 255, 0.08),
+      0 2px 8px rgba(75, 29, 143, 0.04);
+  }
+}
+
+.cardAuth {
+  padding: 12px 14px;
+  width: 140px;
+  top: 12%;
+  right: 8%;
+}
+
+.cardInner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cardAvatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(117, 107, 255, 0.1), rgba(75, 29, 143, 0.04));
+  border: 1.5px solid rgba(117, 107, 255, 0.12);
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cardName {
+  font-size: 12px;
+  font-weight: 600;
+  color: $text-dark;
+  line-height: 1.3;
+}
+
+.cardRole {
+  font-size: 10px;
+  font-weight: 500;
+  color: $text-secondary;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cardShield {
+  padding: 10px 14px;
+  width: 148px;
+  top: 26%;
+  left: 8%;
+}
+
+.cardRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cardLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: $text-dark;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.cardAnalytics {
+  padding: 10px 14px;
+  width: 120px;
+  bottom: 22%;
+  right: 12%;
+}
+
+.cardMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cardValue {
+  font-size: 13px;
+  font-weight: 700;
+  color: $hover-green;
+  line-height: 1.2;
+}
+
+.cardLock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(117, 107, 255, 0.1);
+  top: 45%;
+  right: 32%;
+  box-shadow:
+    0 2px 8px rgba(75, 29, 143, 0.04);
+}
+
+// Decorative floating spheres
+.decoSphere {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.sphere1 {
+  width: 8px;
+  height: 8px;
+  background: radial-gradient(circle at 35% 35%, rgba(117, 107, 255, 0.3), rgba(75, 29, 143, 0.1));
+  top: 20%;
+  left: 40%;
+  filter: blur(1px);
+}
+
+.sphere2 {
+  width: 6px;
+  height: 6px;
+  background: radial-gradient(circle at 35% 35%, rgba(115, 165, 255, 0.25), rgba(117, 107, 255, 0.1));
+  bottom: 35%;
+  left: 28%;
+  filter: blur(0.5px);
+}
+
+// Responsive
+@media (max-width: 767px) {
+  .hero {
+    min-height: auto;
+    padding: 100px 20px 60px;
+  }
+
+  .heading {
+    font-size: 48px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .illustration {
+    height: 340px;
+  }
+
+  .cardAuth {
+    transform: scale(0.85);
+    top: 8%;
+    right: 4%;
+  }
+
+  .cardShield {
+    transform: scale(0.85);
+    top: 22%;
+    left: 4%;
+  }
+
+  .cardAnalytics {
+    transform: scale(0.85);
+    bottom: 18%;
+    right: 8%;
+  }
+
+  .cardLock {
+    transform: scale(0.8);
+    top: 42%;
+    right: 28%;
+  }
+}

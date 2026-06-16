@@ -1,0 +1,21 @@
+@use '../../styles/variables' as *;
+
+.wrapper {
+  position: relative;
+  display: inline;
+}
+
+.highlight {
+  position: absolute;
+  inset: -2px -4px;
+  background: $yellow-highlight;
+  border-radius: 2px;
+  z-index: 0;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+.text {
+  position: relative;
+  z-index: 1;
+}

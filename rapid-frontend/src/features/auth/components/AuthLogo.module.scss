@@ -1,0 +1,18 @@
+@use '../../../shared/styles/variables' as *;
+
+.logoWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+  cursor: default;
+  will-change: transform;
+
+  svg {
+    transition: transform $transition-fast;
+  }
+
+  &:hover svg {
+    transform: scale(1.03);
+  }
+}

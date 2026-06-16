@@ -1,0 +1,52 @@
+@use '../../../shared/styles/variables' as *;
+
+.guidesSection {
+  padding: 60px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 80px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 100px 64px;
+  }
+}
+
+.coverageSection {
+  padding: 60px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 80px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 100px 64px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.guidesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+
+  @media (min-width: $bp-tablet) {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+  }
+}
+
+.coverageGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+
+  @media (min-width: $bp-tablet) {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+}
