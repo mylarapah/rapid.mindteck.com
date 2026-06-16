@@ -1,0 +1,100 @@
+@use '../../../shared/styles/variables' as *;
+
+.section {
+  padding: 60px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 80px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 100px 64px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-family: $font-secondary;
+  font-size: 32px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 40px;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 36px;
+    margin-bottom: 52px;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 720px;
+}
+
+.accordionItem {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  transition: box-shadow $transition-fast;
+
+  &:hover {
+    box-shadow: $shadow-sm;
+  }
+}
+
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 500;
+  color: $text-dark;
+  transition: background $transition-fast;
+
+  &:hover {
+    background: rgba($dark-green, 0.02);
+  }
+
+  &.open {
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.question {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.chevron {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  color: $text-secondary;
+}
+
+.panel {
+  overflow: hidden;
+}
+
+.answer {
+  font-size: 14px;
+  line-height: 1.7;
+  color: $text-secondary;
+  padding: 0 24px 20px;
+}
