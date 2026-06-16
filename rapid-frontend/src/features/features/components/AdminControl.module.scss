@@ -1,0 +1,174 @@
+@use '../../../shared/styles/variables' as *;
+
+.section {
+  padding: 40px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 56px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 72px 64px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: $radius-xl;
+  padding: 32px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 40px 36px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 48px 44px;
+  }
+}
+
+.innerWhite {
+  background: $bg-card;
+  border: 1px solid $border-color;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+
+  @media (min-width: $bp-tablet) {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 32px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 36px;
+  }
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: $text-secondary;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 16px;
+  }
+}
+
+.checklistWrap {
+  margin-top: 8px;
+}
+
+.illustration {
+  display: flex;
+  justify-content: center;
+}
+
+.dashMock {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-xl;
+  padding: 24px;
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: $shadow-md;
+
+  @media (min-width: $bp-tablet) {
+    padding: 28px;
+  }
+}
+
+.dashTop {
+  display: flex;
+  gap: 6px;
+}
+
+.dashDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: $border-color;
+}
+
+.dashHeader {
+  display: flex;
+  gap: 8px;
+}
+
+.dashBadge {
+  height: 24px;
+  flex: 1;
+  border-radius: 6px;
+  background: rgba($dark-green, 0.06);
+}
+
+.dashRow {
+  display: flex;
+  gap: 12px;
+}
+
+.dashStat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: $radius-md;
+  background: rgba($dark-green, 0.03);
+  border: 1px solid $border-color;
+}
+
+.dashStatValue {
+  height: 24px;
+  width: 60%;
+  border-radius: 4px;
+  background: rgba($dark-green, 0.1);
+}
+
+.dashStatLabel {
+  height: 10px;
+  width: 40%;
+  border-radius: 4px;
+  background: rgba($dark-green, 0.05);
+}
+
+.dashTable {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tableRow {
+  height: 12px;
+  border-radius: 4px;
+  background: rgba($dark-green, 0.04);
+}
+
+.tableRow:nth-child(2) {
+  width: 85%;
+}
+
+.tableRow:nth-child(3) {
+  width: 70%;
+}

@@ -1,0 +1,69 @@
+@use '../../../shared/styles/variables' as *;
+
+.section {
+  padding: 40px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 56px 40px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 72px 64px;
+  }
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: $radius-xl;
+  padding: 32px 24px;
+
+  @media (min-width: $bp-tablet) {
+    padding: 40px 36px;
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 48px 44px;
+  }
+}
+
+.innerGreen {
+  background: rgba($dark-green, 0.03);
+  border: 1px solid rgba($dark-green, 0.1);
+}
+
+.header {
+  max-width: 640px;
+  margin-bottom: 28px;
+
+  @media (min-width: $bp-tablet) {
+    margin-bottom: 36px;
+  }
+}
+
+.title {
+  font-family: $font-secondary;
+  font-size: 32px;
+  font-weight: 600;
+  color: $dark-green;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+
+  @media (min-width: $bp-tablet) {
+    font-size: 36px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+
+  @media (min-width: $bp-tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: $bp-laptop) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
